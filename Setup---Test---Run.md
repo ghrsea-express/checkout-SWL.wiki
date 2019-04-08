@@ -1,16 +1,37 @@
 ## App setup:
-1. [ npm install ] => installs required dependencies
-2. [ mysql -u root ] => source schema.sql => creates the db & tables in mysql (must run mysql in schema.sql folder)
-3. [ npm run seed-db ] => seeds data into mysql dbs
+1. Install required dependencies
+```
+npm install
+```
+2. Create db & tables in mysql (must be in folder where schema.sql is kept)
+```
+mysql -u root
+```
+```
+source schema.sql
+```
+3. Seed data into mysql dbs
+```
+npm run seed-db
+```
 
 ***
 
 ## Run Test
-1. [ npm run test ] => runs a testing framework, Jest, on test written in "./src/components" 
+1. Run a testing framework, Jest, on tests written in "./src/components"
+```
+npm run test
+```
 
 ***
 
 ## Run App:
-1. [ npm start ] => runs server.js with nodemon
-2. [ npm react-dev ] => runs webpack, which watches and complies jsx to js.
+1. Boot up server and have nodemon restart server on changes
+```
+npm start 
+```
+2. Run webpack, which watches and complies jsx to js.
+```
+npm react-dev
+```
 
